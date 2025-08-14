@@ -1,11 +1,13 @@
 import { createRoot } from 'react-dom/client';
-
+import "./index.css"
 // import {BrowserRouter} from 'react-router-dom';
 
 const App = () => (
     <>
-        <div>spa-template</div>
-
+        <div>spa-template--</div>
+        <h1 className="text-3xl font-bold underline">
+            Hello world!
+        </h1>
     </>
 )
 
