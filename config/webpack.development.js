@@ -4,7 +4,7 @@ const FriendlyErrorsWebpackPlugin = require('@soda/friendly-errors-webpack-plugi
 const notifier = require('node-notifier');
 const BundleAnalyzerPlugin =
     require('webpack-bundle-analyzer').BundleAnalyzerPlugin;
-const port = 3000;
+const port = 8848;
 module.exports = {
     devServer: {
         // 单页的spa才能使用

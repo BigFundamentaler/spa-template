@@ -4,6 +4,7 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 
 //开启JS多线程的压缩
 const TerserPlugin = require('terser-webpack-plugin');
+//开启CSS多线程压缩
 const CssMinimizerPlugin = require('css-minimizer-webpack-plugin');
 
 //整站离线缓存
