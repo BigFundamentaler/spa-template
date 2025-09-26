@@ -20,6 +20,13 @@ const webpackBaseConfig = {
         filename: 'scripts/[name].bundel.js',
         assetModuleFilename: 'images/[name].[ext]',
     },
+    // 配置自定义loader的查找路径
+    resolveLoader: {
+        modules: [
+            'node_modules',
+            resolve(__dirname, 'loaders') // 自定义loader目录
+        ]
+    },
     resolve: {
         extensions: ['.ts', '.tsx', '.js', '.jsx'],
         plugins: [
