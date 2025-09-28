@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "webpack serve --mode development",
     "client:dev": "webpack --mode development",
     "client:server": "webpack serve --mode development",
     "client:prod": "webpack --mode production",
